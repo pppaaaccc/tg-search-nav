@@ -1,0 +1,91 @@
+{
+  "site": {
+    "title": "TG 搜索机器人导航与可用性监控 | 吉搜新入口与替代方案",
+    "subtitle": "持续追踪 Telegram 搜群、搜频道、搜资源机器人状态，整理快搜、Super 超级搜索与极搜最新可用入口。",
+    "lastUpdated": "2026-12-21",
+    "baseUrl": "https://your-project.pages.dev"
+  },
+  "tools": [
+    {
+      "slug": "kuaisou",
+      "name": "快搜 (KuaiSou)",
+      "name_tw": "快搜 (KuaiSou)",
+      "badge": "主力推荐",
+      "badge_tw": "主力推薦",
+      "status": "online",
+      "statusText": "稳定可用",
+      "statusText_tw": "穩定可用",
+      "speed": "快（秒级返回）",
+      "speed_tw": "快（秒級返回）",
+      "coverage": "群组 / 频道 / 视频 / 音乐",
+      "coverage_tw": "群組 / 頻道 / 影片 / 音樂",
+      "summary": "Telegram 必备的中文搜索引擎，帮你轻松找到有趣的群组、频道、视频与音乐资源，吉搜失效后迁移用户最多的主力替代入口之一。",
+      "summary_tw": "Telegram 必備的中文搜尋引擎，幫你輕鬆找到有趣的群組、頻道、影片與音樂資源，吉搜失效後遷移用戶最多的主力替代入口之一。",
+      "targetUrl": "https://t.me/kuai?start=a_3HF653V",
+      "highlights": [
+        "中文关键词检索命中率高，更新及时",
+        "支持按群组、频道、视频、音乐分类筛选",
+        "当前主入口响应稳定"
+      ],
+      "highlights_tw": [
+        "中文關鍵詞檢索命中率高，更新及時",
+        "支援按群組、頻道、影片、音樂分類篩選",
+        "當前主入口響應穩定"
+      ]
+    },
+    {
+      "slug": "super",
+      "name": "Super 超级搜索",
+      "name_tw": "Super 超級搜尋",
+      "badge": "全能搜索",
+      "badge_tw": "全能搜尋",
+      "status": "online",
+      "statusText": "稳定可用",
+      "statusText_tw": "穩定可用",
+      "speed": "快",
+      "speed_tw": "快",
+      "coverage": "群组 / 频道 / 机器人 (Bot)",
+      "coverage_tw": "群組 / 頻道 / 機器人 (Bot)",
+      "summary": "Telegram 必备搜索神器，快速发现你感兴趣的公开群组、频道与实用机器人，适合与快搜搭配交叉检索。",
+      "summary_tw": "Telegram 必備搜尋神器，快速發現你感興趣的公開群組、頻道與實用機器人，適合與快搜搭配交叉檢索。",
+      "targetUrl": "https://t.me/Super?start=ref-7583752684",
+      "highlights": [
+        "支持群组、频道与各类实用 Bot 检索",
+        "冷门关键词与海外频道覆盖面广",
+        "作为主力双引擎之一稳定运行"
+      ],
+      "highlights_tw": [
+        "支援群組、頻道與各類實用 Bot 檢索",
+        "冷門關鍵詞與海外頻道覆蓋面廣",
+        "作為主力雙引擎之一穩定運行"
+      ]
+    },
+    {
+      "slug": "jiso",
+      "name": "极搜 / 吉搜可用入口 (JiSo)",
+      "name_tw": "極搜 / 吉搜可用入口 (JiSo)",
+      "badge": "老牌替代",
+      "badge_tw": "老牌替代",
+      "status": "backup",
+      "statusText": "可用入口",
+      "statusText_tw": "可用入口",
+      "speed": "较快",
+      "speed_tw": "較快",
+      "coverage": "中文群组 / 频道 / 综合索引",
+      "coverage_tw": "中文群組 / 頻道 / 綜合索引",
+      "summary": "原吉搜老用户习惯的中文检索体验，提供最新可用入口作为防失联备份，建议与快搜、Super 一起收藏备用。",
+      "summary_tw": "原吉搜老用戶習慣的中文檢索體驗，提供最新可用入口作為防失聯備份，建議與快搜、Super 一起收藏備用。",
+      "targetUrl": "https://t.me/jiso?start=a_7583752684",
+      "highlights": [
+        "贴合原吉搜老用户使用习惯",
+        "通过统一 /go/jiso 中转，后续换号无缝切换",
+        "与快搜、Super 组成三引擎防失联方案"
+      ],
+      "highlights_tw": [
+        "貼合原吉搜老用戶使用習慣",
+        "通過統一 /go/jiso 中轉，後續換號無縫切換",
+        "與快搜、Super 組成三引擎防失聯方案"
+      ]
+    }
+  ]
+}
