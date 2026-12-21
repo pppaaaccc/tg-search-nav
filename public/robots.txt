@@ -3,4 +3,4 @@ Allow: /
 Disallow: /go/
 Disallow: /api/
 
-Sitemap: https://your-project.pages.dev/sitemap.xml
+Sitemap: https://tg-search-nav.pages.dev/sitemap.xml
