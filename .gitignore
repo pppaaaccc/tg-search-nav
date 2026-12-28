@@ -5,3 +5,4 @@ node_modules/
 .wrangler/
 __pycache__/
 weekly_publish.log
+tg_nav_bot.log
