@@ -16,6 +16,7 @@
 | **快搜 (KuaiSou)** | 🟢 稳定可用（主力推荐） | 中文群组 / 频道 / 视频 / 音乐 | [立即打开快搜 →](https://tg-search-nav.pages.dev/go/kuaisou?src=github) |
 | **Super 超级搜索** | 🟢 稳定可用（全能搜索） | 群组 / 频道 / 实用 Bot / 海外频道 | [立即打开 Super →](https://tg-search-nav.pages.dev/go/super?src=github) |
 | **极搜 / 吉搜可用入口 (JiSo)** | 🟡 可用入口（老牌替代） | 中文群组 / 频道 / 综合索引 | [立即打开极搜 →](https://tg-search-nav.pages.dev/go/jiso?src=github) |
+| **秒搜 (Miaosou)** | 🟢 可用 | 中文群组 / 频道 / 视频 / 资源 | [打开秒搜 →](https://t.me/miao6bot?start=seo) · [网页版](https://miao6bot.cc) |
 
 ---
 
